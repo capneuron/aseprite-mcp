@@ -1,0 +1,18 @@
+{
+    "servers": {
+        "aseprite": {
+            "type": "stdio",
+            "command": "C:\\Users\\Yuan\\AppData\\Roaming\\Python\\Python313\\Scripts\\uv.exe",
+            "args": [
+                "--directory",
+                "E:\\Projects\\aseprite-mcp",
+                "run",
+                "-m",
+                "aseprite_mcp"
+            ],
+            "env": {
+                "ASEPRITE_PATH": "D:\\SteamLibrary\\steamapps\\common\\Aseprite\\Aseprite.exe"
+            }
+        }
+    }
+}
